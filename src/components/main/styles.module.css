@@ -1,0 +1,44 @@
+.main_container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.main_container h1 {
+    font-weight: 700;
+    font-size: 64px;
+    color: #1ed760;
+}
+
+.main_container span {
+    text-align: center;
+    width: 110px;
+    font-weight: 700;
+    font-size: 32px;
+    color: #1ed760;
+}
+
+.links_social {
+    border: 3px solid #1ed760;
+    border-radius: 68px;
+    min-width: 446px;
+    max-width: 450px;
+    height: 175px;
+    margin-top: 31px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+}
+
+
+.links_social img {
+    width: 100%;
+    object-fit: contain;
+}
+
+.links_social img:hover {
+    width: 110px;
+}
